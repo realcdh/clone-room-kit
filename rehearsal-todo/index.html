@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rehearsal Todo — clean-room TodoMVC-spec build</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="todoapp">
+    <header class="header">
+      <h1>todos</h1>
+      <input class="new-todo" placeholder="What needs to be done?" autofocus aria-label="New todo">
+    </header>
+    <main class="main" hidden>
+      <div class="toggle-all-wrap">
+        <input id="toggle-all" class="toggle-all" type="checkbox">
+        <label for="toggle-all" aria-label="Mark all as complete"></label>
+      </div>
+      <ul class="todo-list"></ul>
+    </main>
+    <footer class="footer" hidden>
+      <span class="todo-count"></span>
+      <ul class="filters">
+        <li><a href="#/">All</a></li><li><a href="#/active">Active</a></li><li><a href="#/completed">Completed</a></li>
+      </ul>
+      <button class="clear-completed">Clear completed</button>
+    </footer>
+  </section>
+  <footer class="info">
+    <p>Double-click to edit a todo</p>
+    <p>Clean-room rehearsal for Clone Hackathon (haX.baby)</p>
+    <p>Behaviour from the public <a href="https://github.com/tastejs/todomvc/blob/master/app-spec.md">TodoMVC spec</a></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

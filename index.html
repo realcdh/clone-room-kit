@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clone-room-kit — Clone Hackathon practice builds</title>
+<style>
+  :root { --ink:#1d2024; --muted:#5b636e; --rule:#e3e6ea; --accent:#2f5bd3; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#fafbfc; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .label { display:inline-block; font-size:13px; color:var(--muted); border:1px solid var(--rule); border-radius:999px; padding:2px 10px; margin-bottom:24px; }
+  a.card { display:block; background:#fff; border:1px solid var(--rule); border-radius:10px; padding:18px 20px; margin:12px 0; color:inherit; text-decoration:none; }
+  a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(47,91,211,.15); }
+  a.card strong { display:block; font-size:18px; margin-bottom:4px; }
+  a.card span { color: var(--muted); font-size: 15px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin-top: 8px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; }
+  footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>clone-room-kit</h1>
+  <div class="label">Clone Hackathon (haX.baby) practice builds · educational · not affiliated with any product</div>
+  <a class="card" href="rehearsal-board/"><strong>Rehearsal Board</strong><span>Keyboard-first issue board: board and list views, command palette (Ctrl/⌘ K), undo/redo, drag and drop, persistence with migration and recovery. Press ? inside for shortcuts.</span></a>
+  <a class="card" href="rehearsal-todo/"><strong>Rehearsal Todo</strong><span>Clean-room build of the public TodoMVC behaviour spec, styled from measured screenshots. Used to calibrate the parity meter.</span></a>
+  <h2>Parity meter, TodoMVC rehearsal</h2>
+  <table>
+    <tr><th>Run</th><th>Pixel match</th><th>Edge match</th></tr>
+    <tr><td>Pass 1</td><td>96.59 %</td><td>90.32 %</td></tr>
+    <tr><td>Pass 2</td><td>99.28 %</td><td>99.45 %</td></tr>
+    <tr><td>Control: author CSS removed</td><td>89.87 %</td><td>29.64 %</td></tr>
+  </table>
+  <footer>Source and tests: <a href="https://github.com/realcdh/clone-room-kit">github.com/realcdh/clone-room-kit</a> · MIT</footer>
+</main>
+</body>
+</html>

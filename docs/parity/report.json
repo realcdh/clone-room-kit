@@ -1,0 +1,314 @@
+{
+  "build1": {
+    "s1_empty_desktop": {
+      "pixel_match": 0.9754,
+      "edge_match": 0.8885,
+      "mismatch_px": 4531,
+      "size": [
+        550,
+        335
+      ]
+    },
+    "s1_empty_mobile": {
+      "pixel_match": 0.9653,
+      "edge_match": 0.8788,
+      "mismatch_px": 4531,
+      "size": [
+        390,
+        335
+      ]
+    },
+    "s2_three_items_desktop": {
+      "pixel_match": 0.9672,
+      "edge_match": 0.9102,
+      "mismatch_px": 10027,
+      "size": [
+        550,
+        555
+      ]
+    },
+    "s2_three_items_mobile": {
+      "pixel_match": 0.9561,
+      "edge_match": 0.8989,
+      "mismatch_px": 10027,
+      "size": [
+        390,
+        585
+      ]
+    },
+    "s3_filter_active_desktop": {
+      "pixel_match": 0.9695,
+      "edge_match": 0.918,
+      "mismatch_px": 8316,
+      "size": [
+        550,
+        495
+      ]
+    },
+    "s3_filter_active_mobile": {
+      "pixel_match": 0.9594,
+      "edge_match": 0.9076,
+      "mismatch_px": 8316,
+      "size": [
+        390,
+        525
+      ]
+    },
+    "s4_filter_completed_desktop": {
+      "pixel_match": 0.9716,
+      "edge_match": 0.9168,
+      "mismatch_px": 6784,
+      "size": [
+        550,
+        435
+      ]
+    },
+    "s4_filter_completed_mobile": {
+      "pixel_match": 0.9626,
+      "edge_match": 0.9064,
+      "mismatch_px": 6784,
+      "size": [
+        390,
+        465
+      ]
+    },
+    "_mean": {
+      "pixel_match": 0.9659,
+      "edge_match": 0.9032
+    }
+  },
+  "build2": {
+    "s1_empty_desktop": {
+      "pixel_match": 0.992,
+      "edge_match": 0.9907,
+      "mismatch_px": 1481,
+      "size": [
+        550,
+        335
+      ]
+    },
+    "s1_empty_mobile": {
+      "pixel_match": 0.9887,
+      "edge_match": 0.9899,
+      "mismatch_px": 1481,
+      "size": [
+        390,
+        335
+      ]
+    },
+    "s2_three_items_desktop": {
+      "pixel_match": 0.9951,
+      "edge_match": 0.9967,
+      "mismatch_px": 1481,
+      "size": [
+        550,
+        555
+      ]
+    },
+    "s2_three_items_mobile": {
+      "pixel_match": 0.9935,
+      "edge_match": 0.9963,
+      "mismatch_px": 1481,
+      "size": [
+        390,
+        585
+      ]
+    },
+    "s3_filter_active_desktop": {
+      "pixel_match": 0.9946,
+      "edge_match": 0.9962,
+      "mismatch_px": 1481,
+      "size": [
+        550,
+        495
+      ]
+    },
+    "s3_filter_active_mobile": {
+      "pixel_match": 0.9928,
+      "edge_match": 0.9957,
+      "mismatch_px": 1481,
+      "size": [
+        390,
+        525
+      ]
+    },
+    "s4_filter_completed_desktop": {
+      "pixel_match": 0.9938,
+      "edge_match": 0.9956,
+      "mismatch_px": 1481,
+      "size": [
+        550,
+        435
+      ]
+    },
+    "s4_filter_completed_mobile": {
+      "pixel_match": 0.9918,
+      "edge_match": 0.995,
+      "mismatch_px": 1481,
+      "size": [
+        390,
+        465
+      ]
+    },
+    "_mean": {
+      "pixel_match": 0.9928,
+      "edge_match": 0.9945
+    }
+  },
+  "ctrl_unstyled": {
+    "s1_empty_desktop": {
+      "pixel_match": 0.9082,
+      "edge_match": 0.4246,
+      "mismatch_px": 16920,
+      "size": [
+        550,
+        335
+      ]
+    },
+    "s1_empty_mobile": {
+      "pixel_match": 0.8849,
+      "edge_match": 0.4296,
+      "mismatch_px": 14420,
+      "size": [
+        374,
+        335
+      ]
+    },
+    "s2_three_items_desktop": {
+      "pixel_match": 0.9129,
+      "edge_match": 0.2489,
+      "mismatch_px": 26574,
+      "size": [
+        550,
+        555
+      ]
+    },
+    "s2_three_items_mobile": {
+      "pixel_match": 0.8857,
+      "edge_match": 0.2731,
+      "mismatch_px": 25018,
+      "size": [
+        374,
+        585
+      ]
+    },
+    "s3_filter_active_desktop": {
+      "pixel_match": 0.9137,
+      "edge_match": 0.2414,
+      "mismatch_px": 23506,
+      "size": [
+        550,
+        495
+      ]
+    },
+    "s3_filter_active_mobile": {
+      "pixel_match": 0.8873,
+      "edge_match": 0.2808,
+      "mismatch_px": 22135,
+      "size": [
+        374,
+        525
+      ]
+    },
+    "s4_filter_completed_desktop": {
+      "pixel_match": 0.9122,
+      "edge_match": 0.2337,
+      "mismatch_px": 21004,
+      "size": [
+        550,
+        435
+      ]
+    },
+    "s4_filter_completed_mobile": {
+      "pixel_match": 0.8844,
+      "edge_match": 0.2394,
+      "mismatch_px": 20101,
+      "size": [
+        374,
+        465
+      ]
+    },
+    "_mean": {
+      "pixel_match": 0.8987,
+      "edge_match": 0.2964
+    }
+  },
+  "ctrl_refagain": {
+    "s1_empty_desktop": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        550,
+        335
+      ]
+    },
+    "s1_empty_mobile": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        390,
+        335
+      ]
+    },
+    "s2_three_items_desktop": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        550,
+        555
+      ]
+    },
+    "s2_three_items_mobile": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        390,
+        585
+      ]
+    },
+    "s3_filter_active_desktop": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        550,
+        495
+      ]
+    },
+    "s3_filter_active_mobile": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        390,
+        525
+      ]
+    },
+    "s4_filter_completed_desktop": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        550,
+        435
+      ]
+    },
+    "s4_filter_completed_mobile": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0,
+      "mismatch_px": 0,
+      "size": [
+        390,
+        465
+      ]
+    },
+    "_mean": {
+      "pixel_match": 1.0,
+      "edge_match": 1.0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rehearsal Board: a keyboard-first issue board. Original clean-room practice build.">
+  <title>Rehearsal Board</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%230a6f6a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1 class="brand">Rehearsal Board</h1>
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="btn-undo" data-action="undo" disabled>Undo</button>
+        <button type="button" class="btn" id="btn-redo" data-action="redo" disabled>Redo</button>
+        <button type="button" class="btn" data-action="help">Shortcuts <kbd>?</kbd></button>
+        <button type="button" class="btn btn-primary" data-action="create">New issue <kbd>C</kbd></button>
+      </div>
+    </header>
+
+    <div id="banner" class="banner" role="status" hidden>
+      <span>Saved data could not be read. A backup was kept and the board started fresh.</span>
+      <button type="button" class="btn" data-action="dismiss-notice">Dismiss</button>
+    </div>
+
+    <div class="toolbar" role="search">
+      <input id="search" class="search" type="search" placeholder="Search issues  ( / )" aria-label="Search issues" autocomplete="off">
+      <select id="filter-priority" aria-label="Filter by priority"></select>
+      <select id="sort" aria-label="Sort list by" hidden></select>
+      <button type="button" class="btn" id="btn-view" data-action="toggle-view">List view <kbd>V</kbd></button>
+      <div id="label-filters" class="label-filters" role="group" aria-label="Filter by label" hidden></div>
+    </div>
+
+    <main id="main" class="main" tabindex="-1" aria-label="Issues"></main>
+
+    <footer class="footer">Rehearsal Board — original clean-room practice build for Clone Hackathon (haX.baby). Educational, not affiliated with any product.</footer>
+  </div>
+
+  <div id="layers"></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+parity/out/
+node_modules/
+*.webm

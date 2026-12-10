@@ -1,0 +1,18 @@
+{
+  "note": "Human-level steps only. Same scenario runs against the reference and the build.",
+  "states": [
+    {"name": "s1_empty", "steps": []},
+    {"name": "s2_three_items", "steps": [
+      {"do": "type", "sel": ".new-todo", "text": "Buy oat milk"},
+      {"do": "type", "sel": ".new-todo", "text": "Write the parity report"},
+      {"do": "type", "sel": ".new-todo", "text": "Ship the rehearsal build"},
+      {"do": "click", "sel": ".todo-list li .toggle", "nth": 1}
+    ]},
+    {"name": "s3_filter_active", "steps": [
+      {"do": "click", "sel": ".filters a[href='#/active']"}
+    ]},
+    {"name": "s4_filter_completed", "steps": [
+      {"do": "click", "sel": ".filters a[href='#/completed']"}
+    ]}
+  ]
+}
