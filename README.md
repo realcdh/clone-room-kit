@@ -9,9 +9,9 @@ Live: https://realcdh.github.io/clone-room-kit/
 | Path | What it is |
 |---|---|
 | `rehearsal-board/` | Rehearsal Board: an original keyboard-first issue board (board/list views, command palette, undo/redo, drag and drop, persistence with migration and corrupt-data recovery, empty/loading/error states, 390 px layout). |
-| `rehearsal-todo/` | A clean-room build of the public [TodoMVC behaviour spec](https://github.com/tastejs/todomvc/blob/master/app-spec.md), styled only from measured screenshots of the MIT-licensed reference. Used to calibrate the parity meter. |
+| `rehearsal-todo/` | A clean-room build of the public [TodoMVC behaviour spec](https://github.com/tastejs/todomvc/blob/master/app-spec.md), styled by a model that, as the CSS shows, recalled parts of the MIT-licensed todomvc-app-css (credited in the file). Used only to calibrate the parity meter. |
 | `blind-issues/` | Blind test: an issue-list screen rebuilt from screenshots of a held-out target whose source the builder never opened. |
-| `parity/` | `shoot.py` (scripted screenshots, PNG only) and `diff.py` (pixel match + edge match + heatmap). `parity/targets/` holds the held-out target, added after the test. |
+| `parity/` | `shoot.py` (scripted screenshots, PNG only) and `diff.py` (pixel match + edge match + heatmap). `parity/targets/` holds the held-out target, added after the test (same commit as the rebuild, so git cannot prove the order). |
 | `tests/` | 44 Playwright end-to-end tests. Any console error or warning fails a test. |
 | `runbook/` | 72-hour finale plan and the parity checklist template. |
 | `docs/parity/` | Parity report and heatmaps from the TodoMVC rehearsal. |
@@ -37,7 +37,7 @@ python3 parity/diff.py parity/out --ref ref --build build --json parity/out/repo
 
 | Run | Pixel match | Edge match |
 |---|---|---|
-| Pass 1 (first build from measurements) | 96.59 % | 90.32 % |
+| Pass 1 (first build) | 96.59 % | 90.32 % |
 | Pass 2 (title offset, label weight, filter spacing fixed) | 99.28 % | 99.45 % |
 | Control: same markup with author CSS removed | 89.87 % | 29.64 % |
 | Control: reference shot twice (noise floor) | 100.00 % | 100.00 % |
@@ -61,7 +61,7 @@ path. The builder saw nothing but screenshots from `shoot.py` (2 states x 2 view
 | Pass 4 (detail panel spacing) | 98.59 % | 99.18 % |
 | Control: same markup with author CSS removed | 91.14 % | 28.20 % |
 
-Pass 2 made the mobile list worse (edge 87.10 % to 85.79 %) while fixing desktop; pass 3 fixed it. The font was
+Pass 2 made the mobile list worse (edge 87.10 % to 85.79 %) while fixing desktop; pass 3 fixed it but dropped the mobile detail (89.55 % to 84.24 %), which pass 4 fixed. The font was
 identified by rendering 9 candidate families at several sizes and weights and matching ink width and height of two
 text runs. The only description text in the rebuild is the one visible in the screenshots.
 
@@ -69,7 +69,7 @@ text runs. The only description text in the rebuild is the one visible in the sc
 
 - No mirrors, no `curl`/`wget` of target pages, no copied CSS/JS bundles, no hotlinked assets.
 - The parity tool stores screenshots only; it never saves DOM, CSS, scripts or network responses.
-- Styles are written from measured screenshots (colour samples, text extents, row boundaries).
+- Styles are written from measured screenshots (colour samples, text extents, row boundaries); the TodoMVC calibration is the exception noted in AI_DISCLOSURE.md.
 - Every build carries a visible label saying it is a Clone Hackathon practice build.
 
 ## AI tool disclosure

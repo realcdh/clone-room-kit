@@ -1,4 +1,6 @@
-/* Hand-written from measured screenshots of the reference (no reference CSS read or copied). */
+/* Drafted by an AI model for the TodoMVC parity calibration. The reference CSS was not opened, but several values
+   (e.g. the invisible alpha, the checkbox SVG path, hover colours) cannot come from screenshots and are model recall
+   of todomvc-app-css (MIT License, TodoMVC contributors, https://github.com/tastejs/todomvc-app-css). */
 :root {
   --page: #f5f5f5;
   --paper: #fff;
