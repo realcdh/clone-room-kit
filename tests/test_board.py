@@ -605,3 +605,12 @@ def test_default_motion_uses_spring_enter(session, server):
     )
     assert float(timing[0].rstrip("s")) <= 0.22
     assert "cubic-bezier(0.2, 0.9, 0.3, 1.2)" in timing[1]
+
+
+def test_mod_b_toggles_view(page, server):
+    open_app(page, server)
+    load_sample(page)
+    page.keyboard.press("ControlOrMeta+b")
+    expect(page.locator("[data-testid=list]")).to_be_visible()
+    page.keyboard.press("ControlOrMeta+b")
+    expect(page.locator("[data-testid=board]")).to_be_visible()

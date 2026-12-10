@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northwind – Active issues</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;animation:none!important;transition:none!important}
+:root{--bg:#fbf8f3;--panel:#f2ede4;--ink:#2a2622;--mute:#8a8176;--line:#e3dccf;--acc:#c2410c;--acc2:#7c3aed}
+body{font-family:Optima,Candara,"Segoe UI",Avenir,"Trebuchet MS",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;display:flex;min-height:100vh}
+.side{width:224px;background:var(--panel);border-right:1px solid var(--line);padding:18px 12px;flex-shrink:0}
+.ws{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;padding:4px 8px 18px}
+.ws i{width:24px;height:24px;border-radius:7px;background:var(--acc);display:block}
+.side a{display:block;padding:8px 10px;border-radius:7px;color:#5b534a;text-decoration:none;margin-bottom:2px}
+.side a.on{background:#fff;color:var(--acc);font-weight:700;box-shadow:0 1px 0 var(--line)}
+.topbar{display:none}
+main{flex:1;min-width:0;padding:28px 32px}
+header.h{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+h1{font-size:24px;letter-spacing:-.3px}
+.new-btn{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer}
+.issues{list-style:none;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.issue{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+.issue:last-child{border-bottom:0}
+.issue:hover{background:#fdf6ee}
+.issue.sel{background:#fbeee0}
+.st{width:16px;height:16px;border-radius:50%;border:2px solid var(--mute);flex-shrink:0;position:relative}
+.st.prog{border-color:#d97706;background:linear-gradient(90deg,#d97706 50%,transparent 50%)}
+.st.done{border-color:#15803d;background:#15803d}
+.st.todo{border-color:#a8a095}
+.st.rev{border-color:var(--acc2);background:conic-gradient(var(--acc2) 75%,transparent 0)}
+.key{color:var(--mute);font-size:12px;width:56px;font-variant-numeric:tabular-nums;flex-shrink:0}
+.ttl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.pill{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:#5b534a;white-space:nowrap}
+.pill.b{background:#fde8e1;border-color:#f5c5b5;color:#9a3412}
+.pill.f{background:#ece6fb;border-color:#d4c8f5;color:#5b21b6}
+.pr{display:inline-flex;gap:2px;align-items:flex-end;height:14px;width:16px;flex-shrink:0}
+.pr b{width:4px;background:#d6cfc3;display:block}
+.pr b:nth-child(1){height:5px}.pr b:nth-child(2){height:9px}.pr b:nth-child(3){height:14px}
+.pr.p1 b{background:#c2410c}.pr.p2 b:nth-child(-n+2){background:#d97706}.pr.p3 b:nth-child(1){background:#8a8176}
+.av{width:24px;height:24px;border-radius:50%;background:var(--acc2);color:#fff;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.detail{display:none;position:fixed;top:0;right:0;bottom:0;width:380px;background:#fff;border-left:1px solid var(--line);padding:24px;box-shadow:-8px 0 24px rgba(42,38,34,.08);overflow:auto}
+.detail.open{display:block}
+.detail-close{position:absolute;top:14px;right:14px;border:1px solid var(--line);background:var(--panel);width:28px;height:28px;border-radius:7px;cursor:pointer;font-size:16px;line-height:1}
+.d-key{color:var(--mute);font-size:12px;margin-bottom:6px}
+.d-title{font-size:20px;line-height:1.3;margin-bottom:20px;padding-right:30px}
+.row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.row label{width:72px;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+.row select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:#fff}
+.d-desc{margin-top:20px;line-height:1.6;color:#4a443d;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:699px){
+ body{flex-direction:column}
+ .side{display:none}
+ .topbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line);font-weight:700}
+ .topbar i{width:20px;height:20px;border-radius:6px;background:var(--acc)}
+ .topbar span{margin-left:auto;color:var(--mute);font-weight:400;font-size:12px}
+ main{padding:18px 14px}
+ h1{font-size:20px}
+ .issue{flex-wrap:wrap;gap:8px 10px;padding:12px}
+ .ttl{flex:1 1 60%}
+ .detail{width:100%;border-left:0}
+}
+</style></head><body>
+<nav class="side"><div class="ws"><i></i>Northwind</div>
+<a href="#">Inbox</a><a href="#">My issues</a><a href="#" class="on">Active</a><a href="#">Backlog</a><a href="#">Projects</a></nav>
+<div class="topbar"><i></i>Northwind<span>Active</span></div>
+<main>
+<header class="h"><h1>Active issues</h1><button class="new-btn">New issue</button></header>
+<ul class="issues"></ul>
+</main>
+<aside class="detail" aria-label="Issue detail">
+<button class="detail-close" aria-label="Close">&times;</button>
+<div class="d-key"></div><h2 class="d-title"></h2>
+<div class="row"><label>Status</label><select class="d-status"><option>Todo</option><option>In progress</option><option>In review</option><option>Done</option></select></div>
+<div class="row"><label>Priority</label><span class="d-pri"></span></div>
+<div class="row"><label>Labels</label><span class="d-labels"></span></div>
+<p class="d-desc"></p>
+</aside>
+<script>
+var D=[
+{k:"NW-101",t:"Checkout totals drift by one cent on split payments",s:"prog",st:"In progress",p:1,pn:"Urgent",l:[["Bug","b"]],a:"MR",d:"Rounding is applied per line instead of on the order total. Reproduce with a three-way split on any odd-cent cart."},
+{k:"NW-104",t:"Add keyboard shortcuts to the command palette",s:"todo",st:"Todo",p:3,pn:"Low",l:[["Feature","f"],["Design",""]],a:"JA",d:"Power users want to jump between views without leaving the keyboard. Start with the five sidebar destinations and a help overlay."},
+{k:"NW-108",t:"Migrate webhook retries to the new queue",s:"rev",st:"In review",p:2,pn:"High",l:[["Infra","f"]],a:"TK",d:"The legacy worker drops retries after a deploy. Moving them to the durable queue keeps ordering and adds backoff."},
+{k:"NW-112",t:"Empty state copy for archived projects",s:"done",st:"Done",p:3,pn:"Low",l:[],a:"LS",d:"The archived list shows a blank area when nothing matches. Replace it with a short explanation and a link to restore."},
+{k:"NW-115",t:"Investigate slow cold start on the reporting dashboard",s:"prog",st:"In progress",p:2,pn:"High",l:[["Performance","f"],["Bug","b"]],a:"MR",d:"First load takes over six seconds on large workspaces. Profiling points to an unbatched permissions lookup."},
+{k:"NW-119",t:"Support CSV export with custom column order",s:"todo",st:"Todo",p:2,pn:"Medium",l:[["Feature","f"]],a:"JA",d:"Finance asks for exports that match their import template. Let people drag columns and remember the layout."},
+{k:"NW-123",t:"Fix focus ring clipped inside modal dialogs",s:"rev",st:"In review",p:3,pn:"Low",l:[["Accessibility",""]],a:"TK",d:"Tabbing to the first field hides the outline behind the dialog edge. Add inner padding and an inset ring style."}];
+var ul=document.querySelector(".issues");
+function pills(l){return l.map(function(x){return '<span class="pill '+x[1]+'">'+x[0]+'</span>'}).join(" ")}
+D.forEach(function(d,i){var li=document.createElement("li");li.className="issue";
+li.innerHTML='<span class="st '+d.s+'"></span><span class="key">'+d.k+'</span><span class="ttl">'+d.t+'</span>'+pills(d.l)+'<span class="pr p'+d.p+'"><b></b><b></b><b></b></span><span class="av">'+d.a+'</span>';
+li.onclick=function(){open_(i)};ul.appendChild(li)});
+var det=document.querySelector(".detail");
+function open_(i){var d=D[i];
+document.querySelectorAll(".issue").forEach(function(e,j){e.classList.toggle("sel",j===i)});
+det.querySelector(".d-key").textContent=d.k;det.querySelector(".d-title").textContent=d.t;
+det.querySelector(".d-status").value=d.st;
+det.querySelector(".d-pri").innerHTML='<span class="pr p'+d.p+'"><b></b><b></b><b></b></span> '+d.pn;
+det.querySelector(".d-labels").innerHTML=d.l.length?pills(d.l):'<span class="pill">None</span>';
+det.querySelector(".d-desc").textContent=d.d;det.classList.add("open")}
+document.querySelector(".detail-close").onclick=function(){det.classList.remove("open");document.querySelectorAll(".issue.sel").forEach(function(e){e.classList.remove("sel")})};
+</script></body></html>

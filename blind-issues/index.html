@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind parity test — issue list (Clone Hackathon practice build)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="side" aria-label="Workspace">
+  <div class="ws"><span class="logo" aria-hidden="true"></span>Northwind</div>
+  <a href="#">Inbox</a><a href="#">My issues</a><a href="#" class="on" aria-current="page">Active</a><a href="#">Backlog</a><a href="#">Projects</a>
+</nav>
+<div class="topbar"><span class="ws"><span class="logo" aria-hidden="true"></span>Northwind</span><span class="crumb">Active</span></div>
+<main>
+  <header><h1>Active issues</h1><button class="new-btn" type="button">New issue</button></header>
+  <ul class="issues"></ul>
+</main>
+<aside class="detail" hidden aria-label="Issue detail">
+  <button class="detail-close" type="button" aria-label="Close">×</button>
+  <div class="d-key"></div>
+  <h2 class="d-title"></h2>
+  <dl>
+    <dt>Status</dt><dd><select class="d-status"><option>Backlog</option><option>Todo</option><option>In progress</option><option>In review</option><option>Done</option></select></dd>
+    <dt>Priority</dt><dd class="d-prio"></dd>
+    <dt>Labels</dt><dd class="d-labels"></dd>
+  </dl>
+  <p class="d-desc"></p>
+</aside>
+<footer class="label">Clone Hackathon practice build — blind parity test, rebuilt from screenshots only.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

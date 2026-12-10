@@ -310,5 +310,217 @@
       "pixel_match": 1.0,
       "edge_match": 1.0
     }
+  },
+  "blind": {
+    "bb1": {
+      "s1_list_desktop": {
+        "pixel_match": 0.9833,
+        "edge_match": 0.9692,
+        "mismatch_px": 21594,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s1_list_mobile": {
+        "pixel_match": 0.9227,
+        "edge_match": 0.871,
+        "mismatch_px": 25460,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "s2_detail_desktop": {
+        "pixel_match": 0.9788,
+        "edge_match": 0.9444,
+        "mismatch_px": 27412,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s2_detail_mobile": {
+        "pixel_match": 0.9733,
+        "edge_match": 0.8955,
+        "mismatch_px": 8805,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "_mean": {
+        "pixel_match": 0.9645,
+        "edge_match": 0.92
+      }
+    },
+    "bb2": {
+      "s1_list_desktop": {
+        "pixel_match": 0.9963,
+        "edge_match": 0.9923,
+        "mismatch_px": 4859,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s1_list_mobile": {
+        "pixel_match": 0.9238,
+        "edge_match": 0.8579,
+        "mismatch_px": 25092,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "s2_detail_desktop": {
+        "pixel_match": 0.9908,
+        "edge_match": 0.967,
+        "mismatch_px": 11882,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s2_detail_mobile": {
+        "pixel_match": 0.9733,
+        "edge_match": 0.8955,
+        "mismatch_px": 8805,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "_mean": {
+        "pixel_match": 0.971,
+        "edge_match": 0.9282
+      }
+    },
+    "bb3": {
+      "s1_list_desktop": {
+        "pixel_match": 0.9963,
+        "edge_match": 0.9923,
+        "mismatch_px": 4859,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s1_list_mobile": {
+        "pixel_match": 0.9627,
+        "edge_match": 0.988,
+        "mismatch_px": 12274,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "s2_detail_desktop": {
+        "pixel_match": 0.9922,
+        "edge_match": 0.9546,
+        "mismatch_px": 10054,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s2_detail_mobile": {
+        "pixel_match": 0.9784,
+        "edge_match": 0.8424,
+        "mismatch_px": 7101,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "_mean": {
+        "pixel_match": 0.9824,
+        "edge_match": 0.9443
+      }
+    },
+    "bb4": {
+      "s1_list_desktop": {
+        "pixel_match": 0.9963,
+        "edge_match": 0.9923,
+        "mismatch_px": 4859,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s1_list_mobile": {
+        "pixel_match": 0.9627,
+        "edge_match": 0.988,
+        "mismatch_px": 12274,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "s2_detail_desktop": {
+        "pixel_match": 0.995,
+        "edge_match": 0.9925,
+        "mismatch_px": 6468,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s2_detail_mobile": {
+        "pixel_match": 0.9894,
+        "edge_match": 0.9944,
+        "mismatch_px": 3493,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "_mean": {
+        "pixel_match": 0.9859,
+        "edge_match": 0.9918
+      }
+    },
+    "bctrl": {
+      "s1_list_desktop": {
+        "pixel_match": 0.956,
+        "edge_match": 0.1888,
+        "mismatch_px": 57063,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s1_list_mobile": {
+        "pixel_match": 0.857,
+        "edge_match": 0.2961,
+        "mismatch_px": 47056,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "s2_detail_desktop": {
+        "pixel_match": 0.9518,
+        "edge_match": 0.196,
+        "mismatch_px": 62429,
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "s2_detail_mobile": {
+        "pixel_match": 0.881,
+        "edge_match": 0.447,
+        "mismatch_px": 39159,
+        "size": [
+          390,
+          844
+        ]
+      },
+      "_mean": {
+        "pixel_match": 0.9114,
+        "edge_match": 0.282
+      }
+    }
   }
 }

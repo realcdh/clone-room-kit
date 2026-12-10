@@ -1,0 +1,7 @@
+{
+  "note": "Blind held-out target: list screen, then the third issue opened.",
+  "states": [
+    {"name": "s1_list", "steps": []},
+    {"name": "s2_detail", "steps": [{"do": "click", "sel": ".issue", "nth": 2}]}
+  ]
+}

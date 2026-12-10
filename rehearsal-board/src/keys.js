@@ -15,7 +15,7 @@ export const SHORTCUTS = [
   { keys: ['0', '…', '4'], desc: 'Set priority (0 none, 1 urgent … 4 low)' },
   { keys: ['[', ']'], desc: 'Move selected issue to previous / next status' },
   { keys: ['/'], desc: 'Focus search' },
-  { keys: ['V'], desc: 'Toggle board / list view' },
+  { keys: ['V', `${modLabel}+B`], desc: 'Toggle board / list view' },
   { keys: [`${modLabel}+K`], desc: 'Command palette' },
   { keys: [`${modLabel}+Z`], desc: 'Undo' },
   { keys: [`Shift+${modLabel}+Z`], desc: 'Redo' },
@@ -36,6 +36,7 @@ export function resolveKey(e) {
   if (isMod(e) && !e.altKey) {
     if (key === 'k') return ['palette'];
     if (key === 'z') return [e.shiftKey ? 'redo' : 'undo'];
+    if (key === 'b') return ['toggleView'];
     return null;
   }
   if (e.metaKey || e.ctrlKey || e.altKey) return null;
